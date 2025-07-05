@@ -1,0 +1,1 @@
+- Someone wrote a [partial syntax highlighter for PrismJS](https://gist.github.com/phuhl/d6765e170453376e809cee20723e5b03)
